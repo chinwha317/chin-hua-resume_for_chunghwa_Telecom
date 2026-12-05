@@ -2,8 +2,8 @@
 
 Bilingual resume site tailored for enterprise customer technical service / presales roles, published with GitHub Pages.
 
-- 中文版 (Chinese): https://chinwha317.github.io/chin-hua-resume_for_chunghwa_telecom/
-- English: https://chinwha317.github.io/chin-hua-resume_for_chunghwa_telecom/en.html
+- 中文版 (Chinese): https://chinwha317.github.io/chin-hua-resume_for_chunghwa_Telecom/
+- English: https://chinwha317.github.io/chin-hua-resume_for_chunghwa_Telecom/en.html
 
 ## Structure
 
